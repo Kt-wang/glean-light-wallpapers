@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "name": "拾光壁纸库",
+  "items": [
+    {
+      "id": "misty-lake",
+      "title": "雾湖初晓",
+      "kind": "image",
+      "tags": [
+        "风景",
+        "山湖",
+        "日出"
+      ],
+      "thumb": "covers/misty-lake.jpg",
+      "variants": [
+        {
+          "url": "https://github.com/Kt-wang/glean-light-wallpapers/releases/download/pack-001/misty-lake.png",
+          "width": 1672,
+          "height": 941,
+          "bytes": 1934012
+        }
+      ],
+      "sha256": "b00e623ca4f2b02a62e4d350109f710b104802c8a8bd898b91b583a43c09eed8"
+    }
+  ]
+}
